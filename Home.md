@@ -1,3 +1,3 @@
-The world has gone all Fossified!
+## The world is Fossified
 
 How to be a [guest](Guest) on Fossified.
