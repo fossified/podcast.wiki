@@ -12,7 +12,7 @@ We imagine that our audience is like us. Fairly technical. Open Source aware. Ke
 
 ## Guest
 
-As a guest on this podcast we consider you our friend and you are invited to participate as an equal. You are probably an expert in a particular subject which might be the primary reason you are invited, but feel encouraged to participate freely.
+As a guest on this podcast we consider you our friend and you are invited to participate as an equal. You are probably an expert in a particular subject which might be the primary reason you are invited, but feel encouraged to participate freely. Feel free to send us papers/articles you think we (hosts) need to read before the recording. 
 
 The Fossified format is more discussion and questions rather than lecture style. We may drift from the subjects temporarily and that's also fine.
 
