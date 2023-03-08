@@ -20,4 +20,4 @@ As a guest, you are also more than welcome to ask questions to the hosts about t
 
 If you, dear guest, realize that you say something during the podcast that you regret and don't want included, just tell us and that part will be edited out. We should all feel comfortable and happy with what is being shipped.
 
-Consider using a headset and a decent microphone for the recording for optimized quality.
+Consider using a headset and a decent microphone for the recording for optimized quality. It would be great if you could record Audio locally (e.g. using an external device or on your computer using audacity), just in case.
